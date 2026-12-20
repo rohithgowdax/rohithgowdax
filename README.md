@@ -1,5 +1,5 @@
 <div align="center">
-  <img  src="https://capsule-render.vercel.app/api?type=venom&height=98&section=header&reversal=false&text=www.rohithgowda.dev&fontSize=50&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
+  <img  src="https://capsule-render.vercel.app/api?type=venom&height=98&section=header&reversal=false&text=rohithgowda.dev&fontSize=50&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
 </div>
 
 # Hello there! 👋
